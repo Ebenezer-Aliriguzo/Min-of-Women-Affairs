@@ -1,0 +1,15 @@
+.departments-container {
+  padding: 20px;
+}
+
+.departments-container h3, .departments-container h4 {
+  margin-bottom: 20px;
+}
+
+.departments-container p {
+  margin-bottom: 20px;
+}
+
+.departments-container .MuiListItem-root {
+  margin-bottom: 10px;
+}

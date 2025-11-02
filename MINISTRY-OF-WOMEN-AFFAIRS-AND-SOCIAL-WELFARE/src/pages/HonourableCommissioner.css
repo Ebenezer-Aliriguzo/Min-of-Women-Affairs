@@ -1,0 +1,29 @@
+.commissioner-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.commissioner-container h3 {
+  margin-bottom: 20px;
+}
+
+.commissioner-card {
+  margin: auto;
+  max-width: 600px;
+}
+
+.commissioner-card img {
+  border-bottom: 1px solid #ddd;
+}
+
+.commissioner-card .MuiCardContent-root {
+  padding: 16px;
+}
+
+.commissioner-card .MuiTypography-h5 {
+  margin-bottom: 8px;
+}
+
+.commissioner-card .MuiTypography-body1 {
+  text-align: left;
+}

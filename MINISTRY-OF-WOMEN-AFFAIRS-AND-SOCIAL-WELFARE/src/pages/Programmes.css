@@ -1,0 +1,33 @@
+.programmes-container {
+  padding: 20px;
+}
+
+.programmes-container h3 {
+  margin-bottom: 20px;
+}
+
+.programme-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.programme-card img {
+  border-bottom: 1px solid #ddd;
+}
+
+.programme-card .MuiCardContent-root {
+  padding: 16px;
+}
+
+.programme-card .MuiTypography-h5 {
+  margin-bottom: 8px;
+}
+
+.programme-card ul {
+  padding-left: 20px;
+}
+
+.programme-card li {
+  margin-bottom: 8px;
+}

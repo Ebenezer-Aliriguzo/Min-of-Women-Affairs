@@ -1,0 +1,85 @@
+.news-container {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  text-align: left;
+}
+
+.news-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.news-title {
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: bold;
+}
+
+.news-content {
+  margin-bottom: 20px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.news-date {
+  display: block;
+  margin-top: 10px;
+  color: #888;
+  font-style: italic;
+}
+
+.news-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.back-button {
+  background-color: #4CAF50;
+  color: white;
+  text-transform: uppercase;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.back-button:hover {
+  background-color: #45a049;
+}
+
+.share-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.share-button {
+  background-color: #1DA1F2;
+  color: white;
+  text-transform: uppercase;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.share-button.facebook {
+  background-color: #3b5998;
+}
+
+.share-button.whatsapp {
+  background-color: #25D366;
+}
+
+.share-button:hover {
+  opacity: 0.8;
+}

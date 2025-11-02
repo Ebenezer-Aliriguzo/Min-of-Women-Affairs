@@ -1,0 +1,15 @@
+.affiliations-container {
+  padding: 20px;
+}
+
+.affiliations-container h3, .affiliations-container h4 {
+  margin-bottom: 20px;
+}
+
+.affiliations-container p {
+  margin-bottom: 20px;
+}
+
+.affiliations-container .MuiListItem-root {
+  margin-bottom: 10px;
+}

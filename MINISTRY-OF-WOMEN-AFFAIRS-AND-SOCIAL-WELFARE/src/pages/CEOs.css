@@ -1,0 +1,33 @@
+.ceos-container {
+  padding: 20px;
+}
+
+.ceos-container h3 {
+  margin-bottom: 20px;
+}
+
+.ceos-container p {
+  margin-bottom: 20px;
+}
+
+.ceo-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.ceo-card img {
+  border-bottom: 1px solid #ccc;
+}
+
+.ceo-card .MuiCardContent-root {
+  padding: 16px;
+}
+
+.ceo-card .MuiTypography-h5 {
+  margin-bottom: 8px;
+}
+
+.ceo-card .MuiTypography-subtitle1 {
+  margin-bottom: 16px;
+}

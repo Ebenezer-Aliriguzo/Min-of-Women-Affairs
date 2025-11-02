@@ -1,0 +1,15 @@
+body {
+  background-color: white;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.App {
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .App {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,34 @@
+.press-releases-container {
+  padding: 20px;
+}
+
+.press-releases-container h3 {
+  margin-bottom: 20px;
+}
+
+.press-release-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.press-release-card img {
+  border-bottom: 1px solid #ddd;
+}
+
+.press-release-card .MuiCardContent-root {
+  padding: 16px;
+}
+
+.press-release-card .MuiTypography-h5 {
+  margin-bottom: 8px;
+}
+
+.press-release-card .MuiTypography-body2 {
+  margin-bottom: 0;
+}
+
+.press-release-card .press-release-date {
+  margin-top: 10px;
+  font-style: italic;
+}

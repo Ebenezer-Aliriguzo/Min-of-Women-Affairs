@@ -1,0 +1,105 @@
+.who-we-are-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.welcome-container {
+  margin-bottom: 20px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: green;
+  color: white;
+}
+
+.who-we-are-grid {
+  margin-top: 40px;
+}
+
+.who-we-are-card {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: green;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.who-we-are-card-title {
+  margin-bottom: 10px;
+}
+
+.who-we-are-card p {
+  margin-bottom: 0;
+}
+
+.who-we-are-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  max-width: 500px;
+  height: 300px;
+}
+
+.learn-more-button {
+  background-color: green !important;
+  color: white !important;
+  margin-top: 20px;
+}.who-we-are-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.welcome-container {
+  margin-bottom: 20px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: green;
+  color: white;
+}
+
+.who-we-are-grid {
+  margin-top: 40px;
+}
+
+.who-we-are-card {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: green;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.who-we-are-card-title {
+  margin-bottom: 10px;
+}
+
+.who-we-are-card p {
+  margin-bottom: 0;
+}
+
+.who-we-are-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  max-width: 500px;
+  height: 300px;
+}
+
+.learn-more-button {
+  background-color: green !important;
+  color: white !important;
+  margin-top: 20px;
+}
+
+.who-we-are-card .MuiTypography-h4 {
+  color: #FFD700; /* Mirror color for Key Responsibilities title */
+}
+
+.who-we-are-card .MuiListItemText-primary {
+  color: white; /* Maintain consistency with existing color scheme */
+}

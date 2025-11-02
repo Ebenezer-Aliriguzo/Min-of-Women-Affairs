@@ -1,0 +1,30 @@
+.our-structure-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.our-structure-title {
+  color: gold; /* Main title color */
+  margin-bottom: 20px;
+}
+
+.our-structure-grid {
+  margin-top: 40px;
+}
+
+.our-structure-card {
+  background-color: rgba(255, 255, 255, 0.9); /* Smoke white background color */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.our-structure-card-title {
+  color: green; /* Mirror green color */
+  margin-bottom: 10px;
+}
+
+.our-structure-subtitle {
+  color: gold; /* Subtitles color */
+  margin-bottom: 10px;
+}

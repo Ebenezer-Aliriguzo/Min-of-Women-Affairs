@@ -1,0 +1,30 @@
+.staff-container {
+  padding: 20px;
+}
+
+.staff-container h3 {
+  margin-bottom: 20px;
+}
+
+.staff-container p {
+  margin-bottom: 20px;
+}
+
+.staff-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+
+.staff-card img {
+  border-bottom: 1px solid #ddd;
+}
+
+.staff-card .MuiCardContent-root {
+  padding: 16px;
+}
+
+.staff-card .MuiTypography-h5 {
+  margin-top: 8px;
+}

@@ -1,0 +1,40 @@
+.agencies-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.agencies-title {
+  color: gold; /* Main title color */
+  margin-bottom: 20px;
+}
+
+.agencies-description {
+  color: rgba(255, 255, 255, 0.9); /* Smoke white color */
+  margin-bottom: 20px;
+}
+
+.agencies-subtitle {
+  color: gold; /* Subtitles color */
+  margin-bottom: 20px;
+}
+
+.agencies-grid {
+  margin-top: 40px;
+}
+
+.agencies-card {
+  background-color: rgba(255, 255, 255, 0.9); /* Smoke white background color */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.agencies-card-title {
+  color: green; /* Mirror green color */
+  margin-bottom: 10px;
+}
+
+.agencies-thank-you {
+  color: rgba(255, 255, 255, 0.9); /* Smoke white color */
+  margin-top: 20px;
+}

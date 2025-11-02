@@ -1,0 +1,61 @@
+body {
+  background-color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.downloads-container {
+  padding: 20px;
+  text-align: center;
+  background: white;
+  border: 2px solid white;
+}
+
+.downloads-title-container {
+  margin-bottom: 20px;
+  color: white;
+}
+
+.downloads-title {
+  color: white; /* White color for the title */
+}
+
+.downloads-description-container {
+  margin-bottom: 20px;
+  color: white; /* White color for the description */
+}
+
+.downloads-description {
+  color: white; /* White color for the description */
+}
+
+.downloads-box {
+  border: 2px solid white;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  padding: 20px;
+  text-align: left;
+}
+
+.green-bg {
+  background-color: green; /* Green background color */
+  color: white;
+}
+
+.gold-bg {
+  background-color: green; /* Gold background color */
+  color: white;
+}
+
+.download-link {
+  color: white; /* White color for the link */
+  text-decoration: none;
+}
+
+.download-link:hover {
+  text-decoration: underline;
+}
+
+.downloads-card-title {
+  margin-bottom: 10px;
+}

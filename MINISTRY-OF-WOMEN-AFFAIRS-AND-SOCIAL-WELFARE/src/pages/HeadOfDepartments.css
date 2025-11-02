@@ -1,0 +1,33 @@
+.head-of-departments-container {
+  padding: 20px;
+}
+
+.head-of-departments-container h3 {
+  margin-bottom: 20px;
+}
+
+.head-of-departments-container p {
+  margin-bottom: 20px;
+}
+
+.head-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.head-card img {
+  border-bottom: 1px solid #ccc;
+}
+
+.head-card .MuiCardContent-root {
+  padding: 16px;
+}
+
+.head-card .MuiTypography-h5 {
+  margin-bottom: 8px;
+}
+
+.head-card .MuiTypography-subtitle1 {
+  margin-bottom: 16px;
+}

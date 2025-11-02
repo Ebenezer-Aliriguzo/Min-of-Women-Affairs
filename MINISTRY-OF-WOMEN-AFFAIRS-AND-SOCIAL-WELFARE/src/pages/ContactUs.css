@@ -1,0 +1,76 @@
+/* Container styling */
+.contact-us-container {
+  padding: 20px;
+  max-width: 500px;
+  margin: 20px auto;
+  background-color: #f3f4f6; /* Light grey background for contrast */
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Heading styling */
+.contact-us-container h3 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+/* Paragraph styling */
+.contact-us-container p {
+  margin-bottom: 30px;
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Form styling */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Input fields styling */
+.contact-form .MuiTextField-root {
+  margin-bottom: 20px;
+}
+
+.contact-form .MuiInputBase-root {
+  background-color: white;
+}
+
+.contact-form .MuiOutlinedInput-root {
+  fieldset {
+    border-color: #ccc;
+  }
+
+  &:hover fieldset {
+    border-color: #888;
+  }
+
+  &.Mui-focused fieldset {
+    border-color: #333;
+  }
+}
+
+/* Submit button styling */
+.submit-button {
+  align-self: center;
+  background: linear-gradient(45deg, gold, green) !important; /* Gradient background */
+  color: white !important; /* White text color */
+  padding: 10PX !important; /* Small padding for a compact button */
+  font-size: 0.875rem !important; /* Adjust font size */
+  border-radius: 20px !important; /* Rounded button */
+  text-transform: none !important; /* No text transformation */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Light shadow for depth */
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.3s ease, transform 0.3s ease; /* Smooth transitions */
+}
+
+.submit-button:hover {
+  background-color: darkgreen !important; /* Change background color on hover */
+  transform: scale(1.05); /* Slightly enlarge on hover */
+}

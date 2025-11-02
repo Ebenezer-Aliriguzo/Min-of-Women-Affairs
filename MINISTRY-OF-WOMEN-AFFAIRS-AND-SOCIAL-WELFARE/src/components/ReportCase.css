@@ -1,0 +1,41 @@
+.report-case {
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.report-case h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.report-case form {
+  display: flex;
+  flex-direction: column;
+}
+
+.report-case label {
+  margin-bottom: 10px;
+}
+
+.report-case input,
+.report-case textarea {
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.report-case button {
+  padding: 10px;
+  background: linear-gradient(45deg, gold, green);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.report-case button:hover {
+  background-color: darkgreen;
+}

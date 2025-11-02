@@ -1,0 +1,113 @@
+.navbar1-logo {
+  height: 110px; /* Increased the height */
+  margin-right: 20px;
+  margin-bottom: 20px; /* Moved the logo down slightly */
+}
+
+.navbar1-title {
+  flex-grow: 1;
+}
+
+.social-search-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.social-icon {
+  width: 24px;  /* Reduced the size */
+  height: 24px; /* Reduced the size */
+  border-radius: 50%; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white; 
+  font-size: 16px;  /* Reduced the font size */
+}
+
+.social-icon.facebook {
+  color: #1839f2; 
+}
+
+.social-icon.x {
+  color: black; 
+}
+
+.social-icon.whatsapp {
+  color: green; 
+}
+
+.social-icon.gmail {
+  color: rgba(255, 0, 0, 0.705); 
+  -webkit-text-fill-color: transparent;
+}
+
+.search {
+  position: relative;
+  border-radius: 4px;
+  background-color: white;
+  margin-left: 0;
+  width: 200px;
+  display: flex; 
+  align-items: center; 
+}
+
+.search-icon {
+  padding: 0 12px;
+  height: 100%;
+  position: absolute;
+  pointer-events: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.input-root {
+  color: inherit;
+}
+
+.input-input {
+  padding: 8px 8px 8px 0;
+  padding-left: calc(1em + 24px);
+  width: 100%; 
+}
+
+.search-button {
+  margin-left: 8px; 
+  background: linear-gradient(45deg, gold, green) !important;
+  background-clip: text;
+  color: white !important; 
+  height: 30px; 
+  font-size: 0.8rem; 
+  text-transform: uppercase;
+  box-shadow: 0 0 10px gold;
+}
+
+.navbar-marquee {
+  background-color: rgba(0, 128, 0, 0.836);
+  color: white;
+  font-size: 1rem;
+  padding: 10px 0;
+  animation: color-change 10s infinite;
+}
+
+@keyframes color-change {
+  0%, 100% {
+    color: black ;
+  }
+  25% {
+    color: rgb(0, 0, 255);
+  }
+  50% {
+    color: white;
+  }
+  75% {
+    color: rgb(255, 0, 0);
+  }
+}
